@@ -22,9 +22,10 @@ int main(){
             
         }
     }
-    if(t==d*26){
+    if(t==0){
         printf("Add a capital letter to your password\n");
     }
+    t=0;
     for(int i=0;i<d;i++){
         for(int j=0;j<26;j++){
             if(p[i]==s[j]){
@@ -33,9 +34,10 @@ int main(){
             
         }
     }
-    if(t!=d*26){
+    if(t==0){
         printf("Add a small letter to your password\n");
     }
+    t=0;
     for(int i=0;i<d;i++){
         for(int j=0;j<10;j++){
             if(p[i]==n[j]){
@@ -44,9 +46,10 @@ int main(){
             
         }
     }
-    if(t!=d*10){
+    if(t==0){
         printf("Add a number to your password\n");
     }
+    t=0;
     for(int i=0;i<d;i++){
         for(int j=0;j<19;j++){
             if(p[i]==sym[j]){
@@ -55,7 +58,7 @@ int main(){
             
         }
     }
-    if(t!=d*19){
+    if(t==0){
         printf("Add a symbol to your password\n");
     }
     
